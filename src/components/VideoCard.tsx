@@ -40,7 +40,7 @@ function DownloadThumbButton({ video }: { video: VideoData }) {
         const objectUrl = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = objectUrl;
-        a.download = `${video.id || "thumbnail"}.jpg`;
+        a.download = `${video.title || video.id || "thumbnail"}.jpg`;
         document.body.appendChild(a);
         a.click();
         a.remove();
